@@ -22,7 +22,6 @@ data.forEach(id => {
 
 // Sort list - least common
 listId.sort((a, b) => (a[1]-b[1]));
-
 result = listId[0][0] * listId[1][0] * listId[2][0];
 
 // Get puzzle result  

@@ -20,9 +20,7 @@ data.forEach(id => {
         listId.push([id, 1]);
 });
 
-
 listId.sort((a, b) => (b[1]-a[1]));
-
 result = listId[0][0] * listId[1][0] * listId[2][0];
 
 // Get puzzle result  
