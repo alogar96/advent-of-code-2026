@@ -1,4 +1,4 @@
-// Solution for day 4 part 1
+// Solution for day 4 part 2
 // Puzzle: https://adventofcode.com/2026/day/4
 
 const fs = require('node:fs');
