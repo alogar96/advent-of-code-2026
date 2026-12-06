@@ -74,5 +74,6 @@ for (let i = 0; i < data.length; i++) {
 for (const num of numbers) {
     result += num;
 }
+
 // Get puzzle result  
 console.log(result);
